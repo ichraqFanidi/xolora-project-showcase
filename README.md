@@ -130,7 +130,9 @@ The demonstration focuses on three functional testing scenarios:
 
 ### 🎥 Functional Testing Demonstration
 
-[▶️ Watch Xolora – Functional Testing Demo](https://youtu.be/15N9dW-wONc)
+Watch a short demonstration of Xolora, showcasing authentication, organization user management, role-based access, and AI assistant interactions.
+
+[▶ Watch Xolora Demo](https://youtu.be/15N9dW-wONc)
 
 **Testing Focus:** Authentication | User Management | Role-Based Access | AI Assistant
 
