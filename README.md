@@ -107,7 +107,34 @@ My responsibilities included:
 
 ##  Project Demonstration
 
-A short demonstration of Xolora's main functionalities.
+
+## 🧪 Software Testing & Functional Validation
+
+Beyond Full-Stack Development, this project provided an opportunity to explore software testing and quality assurance through the validation of key application workflows.
+
+The demonstration focuses on three functional testing scenarios:
+
+### 1. Authentication Testing
+- Verify administrator login and access to the organization dashboard.
+- Check the expected behavior after successful authentication.
+
+### 2. User Management & Role-Based Access Testing
+- Validate the new user approval workflow.
+- Verify organization member management.
+- Check role assignment and access permissions for different user types, including Media Buyers.
+
+### 3. AI Assistant Functional Testing
+- Verify message submission.
+- Validate the assistant's response.
+- Check the basic conversational interaction.
+
+### 🎥 Functional Testing Demonstration
+
+[▶️ Watch Xolora – Functional Testing Demo](YOUR_VIDEO_LINK_HERE)
+
+**Testing Focus:** Authentication | User Management | Role-Based Access | AI Assistant
+
+
 
 <p align="center">
   <a href="YOUR_VIDEO_LINK_HERE">
